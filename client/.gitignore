@@ -1,0 +1,16 @@
+# Dependencies and generated output
+node_modules/
+**/node_modules/
+client/dist/
+**/dist/
+
+# Local environment secrets/configuration
+.env
+.env.*
+!.env.example
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/

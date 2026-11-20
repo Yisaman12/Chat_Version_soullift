@@ -1,0 +1,19 @@
+/* calendar (used by the booking form and the admin dashboard) */
+.date-field { display: flex; flex-direction: column; gap: .3rem; font-size: .9rem; color: var(--muted); }
+.cal { background: var(--bg); border: 1px solid #cccccc; border-radius: 10px; padding: .8rem; color: var(--text); }
+.cal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: .6rem; }
+.cal-head button { background: none; border: 1px solid #cccccc; color: var(--text); width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; }
+.cal-head button:disabled { opacity: .3; cursor: not-allowed; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.cal-week { text-align: center; font-size: .75rem; color: var(--muted); padding-bottom: .2rem; }
+.cal-day { aspect-ratio: 1; border: 1px solid transparent; background: var(--panel); color: var(--text); border-radius: 8px; cursor: pointer; font: inherit; }
+.cal-day:hover:not(:disabled) { border-color: var(--accent); }
+.cal-day.selected { background: var(--accent); color: #fff; font-weight: 700; }
+.cal-day.booked { background: #dddddd; color: #999; text-decoration: line-through; cursor: not-allowed; }
+.cal-day.past { background: transparent; color: #bbb; cursor: not-allowed; }
+.cal-legend { display: flex; gap: 1rem; margin-top: .6rem; font-size: .8rem; color: var(--muted); flex-wrap: wrap; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: .3rem; }
+.dot.sel { background: var(--accent); }
+.dot.bk { background: #dddddd; border: 1px solid #bbb; }
+.cal-picked { margin: .6rem 0 0; font-size: .85rem; color: var(--text); }
+.cal-clear { background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; font: inherit; }
